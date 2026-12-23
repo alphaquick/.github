@@ -2,7 +2,7 @@
 
 **AlphaQuick** records markets, prepares the data, and builds the tools to research it.
 
-We are a data and software company (ALPHAQUICK, LDA, Estoril, Portugal). We record order books, trades and full order logs tick by tick on nine exchanges, and prepare SEC filings since 1995 into tables. On that record we build replays and trading terminals for the browser, a live order book feed, and an order-level simulation whose parameter searches run as CUDA kernels on NVIDIA GPUs.
+We are a data and software company (ALPHAQUICK, LDA, Estoril, Portugal). We record order books and trades tick by tick on nine exchanges and the full Hyperliquid order log, and prepare SEC filings going back to 1995 into tables. On that record we build replays and trading terminals for the browser, a live order book feed, and an order-level simulation whose parameter searches run as CUDA kernels on NVIDIA GPUs.
 
 ### Open source
 
